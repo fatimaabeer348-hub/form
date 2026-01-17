@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Standard Bedroom Interior Design Package - Client Inquiry Form</title>
+<style>
+  body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background-color: #F4EFEA;
+    color: #3B2F2F;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  h1 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    color: #8B6F5C;
+    margin-bottom: 20px;
+  }
+  h2 {
+    color: #8B6F5C;
+    border-bottom: 2px solid #CBB8A9;
+    padding-bottom: 10px;
+    margin-top: 40px;
+  }
+  .details {
+    background: #EFE6DC;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+  }
+  .details ul, .details ol {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .workflow {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .workflow ol {
+    counter-reset: step-counter;
+  }
+  .workflow li {
+    counter-increment: step-counter;
+    margin-bottom: 10px;
+  }
+  .workflow li::before {
+    content: counter(step-counter) ". ";
+    font-weight: bold;
+    color: #8B6F5C;
+  }
+  .payment {
+    background: #F9F5F0;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  .payment ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .notes {
+    font-style: italic;
+    color: #6B5A4F;
+  }
+  form {
+    margin-top: 40px;
+  }
+  label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #6B5A4F;
+  }
+  input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #CBB8A9;
+    border-radius: 6px;
+    font-family: inherit;
+    margin-bottom: 15px;
+  }
+  textarea {
+    resize: vertical;
+  }
+  .checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  .checkbox input {
+    margin-right: 10px;
+  }
+  button {
+    background: #8B6F5C;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+  }
+  button:hover {
+    background: #6F5546;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #6B5A4F;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Standard Bedroom Interior Design Package - Client Inquiry Form</h1>
+
+  <div class="details">
+    <h2>PROJECT DETAILS</h2>
+    <ul>
+      <li><strong>Project Type:</strong> Bedroom Interior Design</li>
+      <li><strong>Package Selected:</strong> Standard Package</li>
+      <li><strong>Room Size:</strong> 14 ft × 12 ft</li>
+      <li><strong>Total Area:</strong> 168 Square Feet</li>
+      <li><strong>Design Type:</strong> Design services only</li>
+    </ul>
+  </div>
+
+  <div class="details">
+    <h2>STANDARD PACKAGE SCOPE</h2>
+    <p>You have selected the <strong>Standard Package</strong>, which includes:</p>
+    <ul>
+      <li>Space planning & layout plan</li>
+      <li>Furniture placement</li>
+      <li>Color & material concept</li>
+      <li>3 basic 3D bedroom views</li>
+      <li>2 design revisions</li>
+    </ul>
+  </div>
+
+  <div class="details">
+    <h2>DESIGN WORKING CHART / WORK FLOW</h2>
+    <div class="workflow">
+      <ol>
+        <li>Client brief & requirement discussion</li>
+        <li>Site study & room measurements</li>
+        <li>Space planning & layout design</li>
+        <li>Furniture placement finalization</li>
+        <li>Color & material concept development</li>
+        <li>3D visualization (3 basic bedroom views)</li>
+        <li>Client revisions (up to 2 revisions)</li>
+        <li>Final design approval</li>
+        <li>Final handover of all approved drawings & 3D visuals</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="payment">
+    <h2>PAYMENT SCHEDULE</h2>
+    <ul>
+      <li><strong>40% Advance Payment:</strong> Payable after finalization and approval of the design concept.</li>
+      <li><strong>40% Second Payment:</strong> Payable after delivery of 3D views and rendered visuals.</li>
+      <li><strong>20% Final Payment:</strong> Payable at the time of final handover of all drawings and design files.</li>
+    </ul>
+  </div>
+
+  <div class="notes">
+    <h2>ADDITIONAL NOTES</h2>
+    <ul>
+      <li>The above fees are for design services only</li>
+      <li>Execution and material costs are not included</li>
+      <li>Project timeline will be shared based on scope of work</li>
+      <li>Revisions included in Standard Package: 2</li>
+    </ul>
+  </div>
+
+  <form action="/submit-form" method="POST">  <!-- Replace with your backend endpoint (e.g., Google Forms or server script) -->
+    <h2>CLIENT INFORMATION</h2>
+    
+    <label for="fullName">Client Full Name</label>
+    <input type="text" id="fullName" name="fullName" required>
+    
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" required>
+    
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required>
+    
+    <label for="location">Project Location</label>
+    <input type="text" id="location" name="location" required>
+    
+    <label for="roomSize">Room Size</label>
+    <input type="text" id="roomSize" name="roomSize" value="14 ft × 12 ft" readonly>
+    
+    <label for="package">Package Selected</label>
+    <select id="package" name="package" disabled>
+      <option value="standard" selected>Standard Bedroom Package</option>
+    </select>
+    
+    <div class="checkbox">
+      <input type="checkbox" id="agreement" name="agreement" required>
+      <label for="agreement">I agree to the design workflow and payment terms mentioned above</label>
+    </div>
+    
+    <button type="submit">Submit Inquiry</button>
+  </form>
+
+  <div class="footer">
+    This form is for inquiry purposes. Upon submission, our team will contact you for next steps.
+  </div>
+</div>
+
+</body>
+</html>
